@@ -1,0 +1,8 @@
+{
+  "name": "ModalForge Web3 Studio",
+  "description": "Custom Web3 wallet modal visual designer, client-side WalletConnect v2 / Reown AppKit / Wagmi / Viem signing engine, and production IIFE exporter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
